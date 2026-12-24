@@ -1,0 +1,16 @@
+# Tested with Python 3.13
+numpy==2.5.5
+pandas==2.3.3
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.10.0
+imbalanced-learn==0.14.2
+xgboost==3.5.0
+shap==0.54.1
+# mlxtend 0.24 and 0.25 fail on the Lab 4 data
+mlxtend==0.23.4
+Lifetimes==0.11.3
+prophet==1.6.0
+notebook

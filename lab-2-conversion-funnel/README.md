@@ -1,6 +1,6 @@
 # Digital Conversion Funnel & EDA with Python
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joytun-tonny/Marketing_Analysis_Demo2/blob/main/Lab2_Conversion_Funnel_EDA.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joytun-tonny/Marketing-Analysis-Lab-Demo/blob/main/lab-2-conversion-funnel/Lab2_Conversion_Funnel_EDA.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-data%20wrangling-150458?logo=pandas)
 ![seaborn](https://img.shields.io/badge/seaborn-visualization-4C72B0)
@@ -103,8 +103,8 @@ This project generates a synthetic GA4-style dataset of 5,000 web/app sessions. 
 **Locally:**
 
 ```bash
-git clone https://github.com/joytun-tonny/Marketing_Analysis_Demo2.git
-cd Marketing_Analysis_Demo2
+git clone https://github.com/joytun-tonny/Marketing-Analysis-Lab-Demo.git
+cd Marketing-Analysis-Lab-Demo/lab-2-conversion-funnel
 pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook Lab2_Conversion_Funnel_EDA.ipynb
 ```
