@@ -1,0 +1,17 @@
+region,treated,post,customers,avg_spend,avg_propensity,group_label,period_label
+East,0,0,88,100.32,94.99761363636362,Control(No Campaign),PreCampaign
+East,0,1,88,107.76,94.99761363636362,Control(No Campaign),Post-Campaign
+East,1,0,89,104.05,95.87067415730337,Treated (Campaign),PreCampaign
+East,1,1,89,127.74,95.87067415730337,Treated (Campaign),Post-Campaign
+North,0,0,125,101.46,94.85568,Control(No Campaign),PreCampaign
+North,0,1,125,110.19,94.85568,Control(No Campaign),Post-Campaign
+North,1,0,119,99.51,94.65806722689075,Treated (Campaign),PreCampaign
+North,1,1,119,121.39,94.65806722689075,Treated (Campaign),Post-Campaign
+South,0,0,51,106.0,100.47686274509803,Control(No Campaign),PreCampaign
+South,0,1,51,112.15,100.47686274509803,Control(No Campaign),Post-Campaign
+South,1,0,60,103.65,99.48416666666667,Treated (Campaign),PreCampaign
+South,1,1,60,123.9,99.48416666666667,Treated (Campaign),Post-Campaign
+West,0,0,45,102.82,96.76088888888889,Control(No Campaign),PreCampaign
+West,0,1,45,107.01,96.76088888888889,Control(No Campaign),Post-Campaign
+West,1,0,41,111.53,104.21829268292683,Treated (Campaign),PreCampaign
+West,1,1,41,131.88,104.21829268292683,Treated (Campaign),Post-Campaign

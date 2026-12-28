@@ -1,0 +1,5 @@
+covariate,smd_before_psm,smd_after_psm,abs_smd_before,abs_smd_after
+pre_spend,0.9274,0.0314,0.9274,0.0314
+prior_visits,0.262,-0.0234,0.262,0.0234
+loyalty_tenure_m,0.2334,-0.0375,0.2334,0.0375
+propensity_score,0.9993,0.0002,0.9993,0.0002
